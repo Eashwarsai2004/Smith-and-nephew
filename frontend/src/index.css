@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply transition-colors duration-200;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-300 dark:bg-slate-700 rounded-full hover:bg-gray-400 dark:hover:bg-slate-600;
+}
+
+/* Glassmorphism Classes */
+.glass-panel {
+  @apply bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border border-gray-200/50 dark:border-slate-800/50;
+}
+
+.glass-card {
+  @apply bg-white/70 dark:bg-slate-900/70 backdrop-blur-sm border border-gray-200/40 dark:border-slate-800/40 shadow-sm hover:shadow-md transition-all duration-300;
+}
+
+/* Custom chart tooltips */
+.recharts-default-tooltip {
+  @apply !bg-white/95 dark:!bg-slate-950/95 !border-gray-200 dark:!border-slate-800 !rounded-lg !shadow-lg backdrop-blur-sm !p-3 !text-sm !font-sans !text-gray-900 dark:!text-gray-100 !outline-none !min-w-[150px] !z-50;
+}
+
+.recharts-tooltip-label {
+  @apply !font-semibold !mb-1.5 !text-gray-900 dark:!text-white;
+}
+
+.recharts-tooltip-item {
+  @apply !py-0.5;
+}
